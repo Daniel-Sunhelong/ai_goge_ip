@@ -6,14 +6,20 @@
 <title>Editorial IP Knowledge Card</title>
 <style>
   :root {
-    --paper-bg: #F7F6F1;
-    --header-dark: #213B32;
-    --ip-badge-bg: #E3E7C2;
-    --row-alt: #EAECE2;
-    --border-line: #C9CEC2;
-    --text-main: #1A1F1C;
-    --text-muted: #5A635D;
+    /* Preset 1 (Default): Brick Red x Obsidian Charcoal (great for white/light IPs) */
+    --paper-bg: #F8F6F2;
+    --header-dark: #18191C;
+    --ip-badge-bg: #9E2A2B;
+    --row-alt: #EFECE6;
+    --border-line: #D5CFC6;
+    --kicker-color: #E6A5A5;
+    --text-main: #18191C;
+    --text-muted: #55595E;
   }
+  /* Optional Themes: add class="theme-cobalt" | "theme-obsidian" | "theme-forest" on <body> */
+  body.theme-cobalt { --paper-bg: #F6F7FA; --header-dark: #142136; --ip-badge-bg: #1F4278; --row-alt: #EAEEF5; --border-line: #CBD3E1; --kicker-color: #9BB8E8; }
+  body.theme-obsidian { --paper-bg: #F7F6F3; --header-dark: #141518; --ip-badge-bg: #2B2D33; --row-alt: #ECEAE4; --border-line: #D3D0C8; --kicker-color: #B8B5AD; }
+  body.theme-forest { --paper-bg: #F7F6F1; --header-dark: #213B32; --ip-badge-bg: #E3E7C2; --row-alt: #EAECE2; --border-line: #C9CEC2; --kicker-color: #C7D4C5; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     background: var(--paper-bg);
@@ -62,8 +68,8 @@
   .kicker {
     font-size: 18px;
     letter-spacing: 0.08em;
-    color: #C7D4C5;
-    font-weight: 500;
+    color: var(--kicker-color);
+    font-weight: 600;
   }
   .title-box h1 {
     font-size: 46px;
