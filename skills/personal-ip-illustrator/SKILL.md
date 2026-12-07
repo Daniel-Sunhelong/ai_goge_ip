@@ -29,7 +29,12 @@ Check [ip-character-template.md](./references/ip-character-template.md) (or the 
    - `3D Hand-Sculpted Claymation` (warm matte polymer clay)
 2. **Generate 1–3 Hero Previews**: Lock the character's 4–5 non-negotiable identity anchors (silhouette, hair, glasses/eyes, signature outfit & palette).
 3. **Generate the 16:9 Hands-Free 4-View Turnaround Sheet**: Front / 3/4 45° / Side Profile / Back aligned on the same ground plane, hands completely empty so the IP can hold any prop in future articles. Save to `./resources/ip-turnaround.jpg`.
-4. **Generate 1 Transparent Presenter Cutout (for Format B Cards)**: Your IP holding a small notebook/tool and gesturing cleanly toward the right on a transparent/pure-white background. Save to `./resources/ip-presenter.png`.
+4. **Build a Dynamic Presenter Pose Set (4–6 Rotating Cutouts for Format B Cards)**: Never lock your IP into one stiff standing pose across every card! Generate 4–6 clean transparent-background presenter poses matching different card types:
+   - `pointer` — holding a small wooden pointer/baton or gesturing toward the right title (step-by-step checklists & tutorials);
+   - `compare` — holding a magnifying glass leaning curiously toward the right table (comparison & pitfall cards);
+   - `aha` — raising one finger / holding an open notebook with a lightbulb-free "aha" expression (key insights & takeaways);
+   - `coffee` — holding a coffee mug calmly with an OK/thumbs-up gesture (wrap-ups & casual notes).
+   Save them under `./resources/poses/` (and use OS-native AI subject matting like Apple Vision so fluffy hair/fur edges stay 100% intact).
 
 ---
 
@@ -62,9 +67,10 @@ When the user pastes a full article or tutorial:
 
 Never force an image-generation model to render dense multi-row Chinese/English tables (which causes garbled text). Instead:
 1. Use the bundled [card-template.html](./resources/card-template.html) (warm off-white archival paper `#F7F6F1`, deep forest-green or deep charcoal header `#243D33`, subtle alternating row shading, crisp sans-serif typography, clean bottom footer with column name & page index like `03 / 13`).
-2. Place the user's transparent `./resources/ip-presenter.png` in the top-left presenter badge box (gentle warm tint `#E4E8C5`) gesturing toward the bold main title.
-3. Keep tables scannable for mobile: **2–3 columns**, concise punchy phrases, generous cell padding.
-4. Render the HTML to crisp high-DPI PNG/JPG (`1242×1660` `3:4` for Xiaohongshu carousel cards, or clean `4:3` / `16:10` for WeChat inline tables).
+2. Place the context-matching transparent presenter pose from `./resources/poses/` (e.g., `pointer` with wooden pointer for guides, `compare` with magnifying glass for comparisons, `aha` for key takeaways, `coffee` for wrap-ups) in the top-left badge box — **never repeat the same stiff standing pose on every card**.
+3. **Adaptive Contrast Palette**: Always choose a badge background color that **contrasts strongly** against the IP's face/fur color (e.g., deep brick red `#9E2A2B`, deep cobalt navy `#1F4278`, or matte charcoal `#2B2D33` for a white/light-colored IP; warm pale sage or cream for a dark-colored IP). Users can switch card color themes freely via CSS variables at any time.
+4. Keep tables scannable for mobile: **2–3 columns**, concise punchy phrases, generous cell padding.
+5. Render the HTML to crisp high-DPI PNG/JPG (`1242×1660` `3:4` for Xiaohongshu carousel cards, or clean `4:3` / `16:10` for WeChat inline tables).
 
 ---
 
