@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Editorial IP Knowledge Card</title>
+<style>
+  :root {
+    --paper-bg: #F7F6F1;
+    --header-dark: #213B32;
+    --ip-badge-bg: #E3E7C2;
+    --row-alt: #EAECE2;
+    --border-line: #C9CEC2;
+    --text-main: #1A1F1C;
+    --text-muted: #5A635D;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--paper-bg);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Helvetica Neue", sans-serif;
+    color: var(--text-main);
+    padding: 36px;
+    width: 1080px;
+  }
+  .card {
+    background: var(--paper-bg);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .banner {
+    display: flex;
+    min-height: 210px;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .ip-box {
+    width: 220px;
+    background: var(--ip-badge-bg);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 12px 10px 0;
+    flex-shrink: 0;
+  }
+  .ip-box img {
+    max-width: 195px;
+    max-height: 195px;
+    object-fit: contain;
+    display: block;
+  }
+  .title-box {
+    flex: 1;
+    background: var(--header-dark);
+    color: #FFFFFF;
+    padding: 34px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+  }
+  .kicker {
+    font-size: 18px;
+    letter-spacing: 0.08em;
+    color: #C7D4C5;
+    font-weight: 500;
+  }
+  .title-box h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    font-weight: 800;
+  }
+  .subtitle {
+    font-size: 22px;
+    color: #D9E2DA;
+    font-weight: 400;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-line);
+    background: #FFFFFF;
+  }
+  thead th {
+    background: var(--header-dark);
+    color: #FFFFFF;
+    text-align: left;
+    padding: 18px 24px;
+    font-size: 22px;
+    font-weight: 700;
+    border-right: 1px solid rgba(255,255,255,0.16);
+  }
+  thead th:last-child { border-right: none; }
+  tbody td {
+    padding: 22px 24px;
+    font-size: 23px;
+    line-height: 1.55;
+    vertical-align: top;
+    border-top: 1px solid var(--border-line);
+    border-right: 1px solid var(--border-line);
+  }
+  tbody td:last-child { border-right: none; }
+  tbody td:first-child {
+    background: var(--row-alt);
+    font-weight: 700;
+    width: 24%;
+  }
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1.5px solid var(--text-main);
+    padding-top: 14px;
+    font-size: 19px;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="banner">
+      <div class="ip-box">
+        <!-- Replace with your transparent IP presenter cutout -->
+        <img src="./ip-presenter.png" alt="Personal IP Presenter" />
+      </div>
+      <div class="title-box">
+        <div class="kicker">YOUR NAME / 专栏手册</div>
+        <h1>这里放清晰有力的一句话主标题</h1>
+        <div class="subtitle">副标题：30 秒看懂核心对比与实操步骤</div>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>维度 / 场景</th>
+          <th>传统做法</th>
+          <th>升级做法</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>场景一</td>
+          <td>用简短大白话写清原本的痛点或表现。</td>
+          <td>写清升级后的直接结果，手机端一眼扫完。</td>
+        </tr>
+        <tr>
+          <td>场景二</td>
+          <td>保持每格 1–2 句，绝不堆砌长段落。</td>
+          <td>突出具体数字、动作或反差对比。</td>
+        </tr>
+        <tr>
+          <td>场景三</td>
+          <td>支持自由增减行数，适配公众号与小红书。</td>
+          <td>HTML 渲染保证 100% 零错字、高清锐利。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="footer">
+      <span>专栏名称 · 实测笔记</span>
+      <span>01 / 05</span>
+    </div>
+  </div>
+</body>
+</html>
